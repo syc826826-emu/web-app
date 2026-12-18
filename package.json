@@ -1,0 +1,27 @@
+{
+  "name": "@syc826826-emu/shared-tax-table",
+  "version": "0.1.0",
+  "description": "Shared tax rate table and minor-unit tax helpers for syc826826-emu applications",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syc826826-emu/platform-api.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
