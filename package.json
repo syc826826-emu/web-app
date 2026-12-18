@@ -1,0 +1,12 @@
+{
+  "name": "web-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@syc826826-emu/shared-tax-table": "^0.1.0"
+  }
+}
